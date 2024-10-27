@@ -1,6 +1,7 @@
 ## various dependencies to get init.vim to work correctly
 _Will add to this as I remember the things I forgot to document_
 
+* Install Neovim: [https://github.com/neovim/neovim/blob/master/INSTALL.md#install-from-package](https://github.com/neovim/neovim/blob/master/INSTALL.md#install-from-package)
 * Install vim-plug: [https://github.com/junegunn/vim-plug](https://github.com/junegunn/vim-plug) - vim plugin manager.
 * Before you install copilot chat, run :Copilot setup for authentication. Then proceed you can uncomment the copilot chat plugin and it's dependencies, as well as the lua setup script at the bottom of the file.
 * Install github copilot chat and dependencies: [https://github.com/CopilotC-Nvim/CopilotChat.nvim](https://github.com/CopilotC-Nvim/CopilotChat.nvim)
